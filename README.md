@@ -2,7 +2,7 @@
 
 A full-stack app for splitting shared costs on trips, in flats and across teams.
 
-> **Status:** in development. Tick off features below as they start working.
+> **Status:** Built a full-stack expense splitting app (React, Spring Boot, PostgreSQL) with JWT auth, three split types and a heap-based debt simplification algorithm..
 
 ![Dashboard](screenshot.png)
 
