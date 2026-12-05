@@ -67,7 +67,7 @@ cp .env.example .env        # fill in your values
 docker compose up -d db
 ```
 
-Backend (from the repo root):
+Backend (in the second terminal):
 
 ```bash
 set -a; source .env; set +a
@@ -75,7 +75,7 @@ cd backend
 mvn spring-boot:run
 ```
 
-Frontend (in a second terminal):
+Frontend (from the repo terminal):
 
 ```bash
 cd frontend
