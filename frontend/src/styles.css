@@ -1,14 +1,14 @@
-body { margin: 0; font-family: system-ui, sans-serif; color: #1f2328; }
+body { margin: 0; font-family: system-ui, 'Lucida Sans', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, Arial, Helvetica, sans-serif; color: #1f2328; }
 input, select, button { padding: 8px; margin: 4px 4px 4px 0; font: inherit; border: 1px solid #d0d7de; border-radius: 6px; }
-button { background: #1f6feb; color: #fff; cursor: pointer; }
+button { background: #4a0909; color: #fff; cursor: pointer; }
 .layout { display: flex; flex-wrap: wrap; min-height: 100vh; }
-aside { width: 240px; padding: 16px; background: #f6f8fa; display: flex; flex-direction: column; }
+aside { width: 240px; padding: 16px; background: #776791; display: flex; flex-direction: column; }
 main { flex: 1; min-width: 280px; padding: 16px; }
 .login { max-width: 320px; margin: 10vh auto; display: flex; flex-direction: column; padding: 16px; }
 ul { list-style: none; padding: 0; max-width: 640px; }
-li { border: 1px solid #d0d7de; border-radius: 8px; padding: 12px; margin-bottom: 8px; }
+li { border: 1px solid #2c0707; border-radius: 8px; padding: 12px; margin-bottom: 8px; }
 label { display: inline-block; margin-right: 8px; }
 label input { display: block; }
-.error, .owes { color: #cf222e; }
-.gets { color: #1a7f37; }
+.error, .owes { color: #93151d; }
+.gets { color: #14652b; }
 .owes, .gets { font-weight: 600; }
