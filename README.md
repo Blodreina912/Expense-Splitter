@@ -54,9 +54,9 @@ expense-splitter/
 
 ## Getting started
 
-These steps assume a Maven wrapper in `backend/`, a Vite React app in `frontend/` and a `db` service in `docker-compose.yml`.
 
-**You need:** JDK 17+, a current Node.js LTS release and Docker.
+
+**You need:** JDK 17+, Maven, a current Node.js LTS release and Docker.
 
 ```bash
 git clone https://github.com/Blodreina912/expense-splitter.git
@@ -70,7 +70,7 @@ Backend (from the repo root):
 ```bash
 set -a; source .env; set +a
 cd backend
-./mvnw spring-boot:run
+mvn spring-boot:run
 ```
 
 Frontend (in a second terminal):
@@ -118,7 +118,7 @@ This needs at most n−1 payments for n people, though it isn't always the theor
 ## Tests
 
 ```bash
-cd backend && ./mvnw test
+cd backend && mvn test
 ```
 
 ## License

@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS users (id BIGSERIAL PRIMARY KEY, name TEXT NOT NULL, email TEXT UNIQUE NOT NULL, password_hash TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS groups (id BIGSERIAL PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS group_members (group_id BIGINT REFERENCES groups, user_id BIGINT REFERENCES users, PRIMARY KEY (group_id, user_id));
+CREATE TABLE IF NOT EXISTS expenses (id BIGSERIAL PRIMARY KEY, group_id BIGINT NOT NULL REFERENCES groups, paid_by BIGINT NOT NULL REFERENCES users, description TEXT NOT NULL, amount_paise BIGINT NOT NULL CHECK (amount_paise > 0), created_at TIMESTAMPTZ DEFAULT now());
+CREATE TABLE IF NOT EXISTS expense_splits (expense_id BIGINT REFERENCES expenses, user_id BIGINT REFERENCES users, share_paise BIGINT NOT NULL, PRIMARY KEY (expense_id, user_id));
+CREATE TABLE IF NOT EXISTS settlements (id BIGSERIAL PRIMARY KEY, group_id BIGINT NOT NULL REFERENCES groups, from_user BIGINT NOT NULL REFERENCES users, to_user BIGINT NOT NULL REFERENCES users, amount_paise BIGINT NOT NULL CHECK (amount_paise > 0), created_at TIMESTAMPTZ DEFAULT now());
