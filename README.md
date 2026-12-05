@@ -6,8 +6,6 @@ A full-stack app for splitting shared costs on trips, in flats and across teams.
 
 ![Dashboard](screenshot.png)
 
-![Dashboard](screenshot.png)
-
 ## Why
 
 Someone pays for dinner, someone else books the cab, and by the end of the trip nobody knows who owes what. Expense Splitter keeps the running total and suggests how to settle it.
